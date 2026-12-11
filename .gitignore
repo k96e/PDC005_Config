@@ -1,0 +1,11 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+*.apk
+# 签名密钥，切勿提交
+*.jks
+*.keystore
+keystore.properties
